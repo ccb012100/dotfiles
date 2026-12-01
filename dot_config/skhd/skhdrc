@@ -6,6 +6,7 @@
 # - SysRq (Print Screen) is interpreted as F13 in macOS
 # - To specify a NOP, use "true" or ":"
 # - To pass through a keypress to an application, use the format `"PROCESS_NAME" ~`, e.g. `"terminal" ~`
+# - It appears that neither Cmd+backtick or Opt+backtick can be mapped or emitted.
 # - Contexts 3 intercepts keys before skhd, so I can't map any chords that use the Apple 'fn' key
 #   - TODO: figure out if/how to map a shortcut to emit the keypress that is mapped to Contexts 3's search (for some reason, Contexts doesn't pick it up)
 
