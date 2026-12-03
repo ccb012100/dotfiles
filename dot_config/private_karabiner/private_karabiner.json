@@ -542,90 +542,25 @@
                         ]
                     },
                     {
-                        "enabled": false,
                         "manipulators": [
                             {
                                 "conditions": [
                                     {
                                         "identifiers": [
                                             {
-                                                "description": "Ergodox",
-                                                "is_keyboard": true,
-                                                "vendor_id": 12951
-                                            },
-                                            {
                                                 "description": "Keychron",
                                                 "is_keyboard": true,
                                                 "vendor_id": 13364
                                             }
                                         ],
-                                        "type": "device_unless"
+                                        "type": "device_if"
                                     }
                                 ],
-                                "description": "f19 (left_command) -> left_option [Excluding QMK boards]",
+                                "description": "f24 -> Meh [ZMK workaround]",
                                 "from": {
-                                    "key_code": "f19",
+                                    "key_code": "f24",
                                     "modifiers": { "optional": ["any"] }
                                 },
-                                "to": [{ "key_code": "left_option" }],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
-                        "enabled": false,
-                        "manipulators": [
-                            {
-                                "conditions": [
-                                    {
-                                        "identifiers": [
-                                            {
-                                                "description": "Ergodox",
-                                                "is_keyboard": true,
-                                                "vendor_id": 12951
-                                            },
-                                            {
-                                                "description": "Keychron",
-                                                "is_keyboard": true,
-                                                "vendor_id": 13364
-                                            }
-                                        ],
-                                        "type": "device_unless"
-                                    }
-                                ],
-                                "description": "f20 (right_command) -> right_option [Excluding QMK boards]",
-                                "from": {
-                                    "key_code": "f20",
-                                    "modifiers": { "optional": ["any"] }
-                                },
-                                "to": [{ "key_code": "right_option" }],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
-                        "enabled": false,
-                        "manipulators": [
-                            {
-                                "conditions": [
-                                    {
-                                        "identifiers": [
-                                            {
-                                                "description": "Ergodox",
-                                                "is_keyboard": true,
-                                                "vendor_id": 12951
-                                            },
-                                            {
-                                                "description": "Keychron",
-                                                "is_keyboard": true,
-                                                "vendor_id": 13364
-                                            }
-                                        ],
-                                        "type": "device_unless"
-                                    }
-                                ],
-                                "description": "f18 (left_control) -> Meh [Excluding QMK boards]",
-                                "from": { "key_code": "f18" },
                                 "to": [
                                     {
                                         "key_code": "left_shift",
