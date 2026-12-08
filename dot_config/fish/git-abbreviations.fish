@@ -23,6 +23,7 @@ abbr --add kd git diff
 abbr --add kds git ds
 abbr --add kf git f
 abbr --add kl git l
+abbr --add klo git log -n1
 abbr --add kp git p
 abbr --add kps git ps
 abbr --add ks git s
