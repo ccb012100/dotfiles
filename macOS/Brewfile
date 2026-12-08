@@ -115,14 +115,23 @@ cask "bruno"
 cask "deskpad"
 # Utility to support moving and resizing using a modifier key and mouse drag
 cask "easy-move+resize"
+# Monospaced typeface with programming ligatures for terminals and editors
 cask "font-cascadia-code"
+# Monospaced Cascadia typeface with unjoined programming operators
 cask "font-cascadia-mono"
+# Handwriting-inspired monospaced typeface for code
 cask "font-fantasque-sans-mono"
+# Fantasque Sans Mono patched with Nerd Fonts developer icons
 cask "font-fantasque-sans-mono-nerd-font"
+# Monospaced typeface for Latin and Cyrillic
 cask "font-ibm-plex-mono"
+# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-ibm-plex-sans"
+# Scotch Roman serif typeface for Latin and Cyrillic
 cask "font-ibm-plex-serif"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # Grid-based window snapper, an open source alternative to Divvy
 cask "konieczkow/tap/gridsnap", trusted: true
