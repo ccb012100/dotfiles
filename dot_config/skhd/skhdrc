@@ -37,6 +37,7 @@ alt - b : skhd -k "alt - left"
 shift + cmd - right : yabai -m window --space next --focus
 shift + cmd - 0x2f : yabai -m window --space next --focus # 0x2f = period (.)
 # Move the focused window to the previous Space and focus it
+#: if these don't work on Safari, try restarting Safari (and possibly yabai too(?))
 shift + cmd - left : yabai -m window --space prev --focus
 shift + cmd - 0x2b : yabai -m window --space prev --focus # 0x2b = comma (,)
 
