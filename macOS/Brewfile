@@ -99,8 +99,6 @@ brew "zoxide"
 brew "zsh"
 # A tiling window manager for macOS based on binary space partitioning.
 brew "asmvik/formulae/yabai", trusted: true
-# Coding agent with the IDE wired in
-brew "can1357/tap/omp", trusted: true
 # TUI for chezmoi
 brew "djetelina/tap/cheznav", trusted: true
 # A window border system for macOS
@@ -190,6 +188,7 @@ vscode "jdinhlife.gruvbox"
 vscode "jetbrains.resharper-code"
 vscode "johnpapa.vscode-peacock"
 vscode "mechatroner.rainbow-csv"
+vscode "metaseed.metajump"
 vscode "mishkinf.goto-next-previous-member"
 vscode "ms-dotnettools.csdevkit"
 vscode "ms-dotnettools.csharp"
